@@ -80,6 +80,7 @@ window.ARCADE_CABINETS = [
       id:'adventure', title:'ADVENTURE', tagline:'JUMP AND EXPLORE',
       accent:0x39ff14, x:2.3, z:-5.2, rotY:0, where:'BACK WALL',
       games:[
+        { title: "Brotato (new version)", file: "https://syntax-error-games.github.io/brotato/" },
         { title: "Celeste", file: "https://ubghyper.github.io/GameList.github.io/Celeste/" },
         { title: "Hollow Knight", file: "https://ubghyper.github.io/GameList.github.io/hollowknight/" },
         { title: "Deepest Sword", file: "https://mathv2official.github.io/projects/deepestsword/index.html" },
@@ -120,8 +121,8 @@ window.ARCADE_CABINETS = [
       id:'toybox', title:'TOY BOX', tagline:'ODDS AND ENDS',
       accent:0xb060e0, x:5.3, z:-2.4, rotY:-Math.PI/2, where:'RIGHT WALL',
       games:[
-        { title: "Wacky Steps", file: "https://Gamelist.github.io/Plants-Vs-Zombies-2/" },
-        { title: " PVZ2", file: "https://1games.io/wacky-steps" },
+        { title: "PvZ2", file: "https://Gamelist.github.io/Plants-Vs-Zombies-2/" },
+        { title: " Wacky-steps", file: "https://1games.io/wacky-steps" },
         { title: "Mini Metro", file: "https://ubghyper.github.io/GameList.github.io/Mini-Metro/" },
         { title: "Cookie Clicker", file: "https://ozh.github.io/cookieclicker/" },
         { title: "Clicker Game", file: "games/ClickerGame.html" },
